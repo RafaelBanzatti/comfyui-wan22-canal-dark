@@ -1,0 +1,13 @@
+# Faz o ComfyUI ler (e o Manager salvar) os modelos em /workspace/models,
+# que fica no volume do RunPod e não se perde ao reiniciar o pod.
+workspace:
+  base_path: /workspace/models
+  is_default: true
+  diffusion_models: diffusion_models
+  checkpoints: checkpoints
+  text_encoders: text_encoders
+  clip: text_encoders
+  vae: vae
+  loras: loras
+  upscale_models: upscale_models
+  clip_vision: clip_vision
